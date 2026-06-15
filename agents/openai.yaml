@@ -1,5 +1,4 @@
 interface:
   display_name: "Paper Report PPT"
-  short_description: "Create SR-style academic paper report decks"
-  default_prompt: "Use $make-paper-report-ppt to create a concise paper presentation deck from a paper PDF and figures."
-
+  short_description: "Create SR-style decks and speaker scripts"
+  default_prompt: "Use $make-paper-report-ppt to create a concise paper presentation deck and per-slide speaker script from a paper PDF and figures."
