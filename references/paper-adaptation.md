@@ -14,6 +14,8 @@ Before editing slides, write a short internal outline:
 - Evidence: which experiment most directly supports each contribution?
 - Takeaway: what should the audience remember after the report?
 
+For model papers, immediately follow the fingerprint with a formula/tensor audit. See `method-formula-workflow.md`.
+
 ## Default Structure
 
 Use this when the paper is a standard model or algorithm paper.
@@ -76,6 +78,6 @@ Use a modest tone. State what the paper shows, and avoid making claims broader t
 - Prefer original paper figures when they are readable.
 - Crop formulas from the paper when exact math rendering is time-consuming.
 - Place formulas beside the explanation that uses them.
+- For method-detail slides, crop formulas before final layout. Use the formulas to drive the slide's text order.
 - If a figure is too dense, crop the relevant region or redraw a simplified block diagram while keeping the original terminology.
 - Never leave a figure without a short reading guide.
-

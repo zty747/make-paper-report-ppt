@@ -77,7 +77,8 @@ Design:
 - The explanations follow a process rhythm: first do X, then generate Y, then apply attention/modulation, finally restore or output.
 
 Reusable rule:
-- For a module with several equations, place formulas on the right and keep the natural-language explanation on the left. The formula image should support the text at the same height, so the viewer can read across the page.
+- For a module with equations, first audit the module's data flow, tensor names, shape changes, and formula numbers. Then place formulas on the right and keep the natural-language explanation on the left. The formula image should support the text at the same height, so the viewer can read across the page.
+- Do not replace formula-callout rows with a single generic paragraph. The slide should show how the data moves through the module.
 
 ### Slide 6: Method Detail, Shape Change and Local Comparison
 
@@ -122,7 +123,7 @@ Reusable rule:
 - Title band: place the title near the top center, then a thin divider line under it.
 - Figure-first method slide: use the paper's figure as the main object and keep text below.
 - Pairing slide: left problem, middle transition label, right solution. Use it for background and contribution.
-- Formula callout slide: left text explanation, right formula crop, aligned row by row.
+- Formula callout slide: top module figure, lower-left text explanation, lower-right formula crop, aligned row by row.
 - Evidence slide: top figure, bottom explanation.
 - Summary slide: central paragraph plus one compact technical anchor.
 
@@ -132,4 +133,3 @@ Reusable rule:
 - Highlight concrete terms: module names, key failure modes, important observations, and central mechanisms.
 - Avoid highlighting whole sentences.
 - Use emphasis to help scanning. It should tell the viewer where the argument turns.
-
