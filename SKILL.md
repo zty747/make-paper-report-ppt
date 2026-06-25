@@ -70,7 +70,6 @@ For method pages, make formula assets first and design around them. If a paper h
 When using `python-pptx`, formatted variable text usually requires splitting a variable into runs and setting the run's DrawingML `baseline` attribute. For example, display `F_mlp` as a normal `F` run followed by an editable `mlp` run with a negative baseline. Do not replace editable explanatory text with formula images just to get subscripts.
 
 Preserve these SR template signals:
-
 - 16:9 widescreen layout.
 - Large centered top title with a thin horizontal rule below.
 - Main titles around 32 pt, body text usually 16-20 pt, summary text around 24 pt.
